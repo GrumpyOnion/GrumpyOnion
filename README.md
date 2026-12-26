@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.png" alt="GrumpyOnion" width="600">
+</p>
 
-<!--
-**GrumpyOnion/GrumpyOnion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Grumpy, layered, and always low on stash space.<br>I make mods for the games I play.</p>
 
-Here are some ideas to get you started:
+## SPT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Mod | What it does | Status |
+|---|---|---|
+| **IKMW - I Know My Worth** | Prices on your items, what your raid is worth, and stats for every map | in testing |
+| **IKML - I Know My Limits** | Health, water, energy, weight, raid time and stims in the game view, weight limits in the inventory | in testing |
+
+Both are client mods for SPT 5. They work alone and get along with each other.
